@@ -1,0 +1,87 @@
+LumisHost
++-- .vscode/
+|   +-- extensions.json
+|   +-- launch.json
+|   +-- settings.json
++-- Assembly-CSharp.csproj
++-- Assembly-CSharp-Editor.csproj
++-- Assets/
+|   +-- Editor/
+|   +-- Editor.meta
+|   |   +-- Lumis/
+|   |   +-- Lumis.meta
+|   |   |   +-- LumisClient.cs
+|   |   |   +-- LumisClient.cs.meta
+|   |   |   +-- LumisHistory.cs
+|   |   |   +-- LumisHistory.cs.meta
+|   |   |   +-- LumisSceneContext.cs
+|   |   |   +-- LumisSceneContext.cs.meta
+|   |   |   +-- LumisSettingsWindow.cs
+|   |   |   +-- LumisSettingsWindow.cs.meta
+|   |   |   +-- LumisToolExecutor.cs
+|   |   |   +-- LumisToolExecutor.cs.meta
+|   |   |   +-- LumisTools.cs
+|   |   |   +-- LumisTools.cs.meta
+|   |   |   +-- LumisWindow.cs
+|   |   |   +-- LumisWindow.cs.meta
+|   |   |   +-- Models/
+|   |   |   +-- Models.meta
+|   |   |   |   +-- ChatMessage.cs
+|   |   |   |   +-- ChatMessage.cs.meta
+|   |   |   |   +-- LumisResponse.cs
+|   |   |   |   +-- LumisResponse.cs.meta
+|   |   |   |   +-- ToolCall.cs
+|   |   |   |   +-- ToolCall.cs.meta
+|   +-- InputSystem_Actions.inputactions
+|   +-- InputSystem_Actions.inputactions.meta
+|   +-- Scenes/
+|   +-- Scenes.meta
+|   |   +-- SampleScene.unity
+|   |   +-- SampleScene.unity.meta
+|   +-- Scripts/
+|   +-- Scripts.meta
+|   |   +-- MoveTest2.cs
+|   |   +-- MoveTest2.cs.meta
+|   |   +-- RotateTest1.cs
+|   |   +-- RotateTest1.cs.meta
+|   |   +-- RotateTest2.cs
+|   |   +-- RotateTest2.cs.meta
++-- full-file-structure.txt
++-- LumisHost.slnx
++-- Packages/
+|   +-- manifest.json
+|   +-- packages-lock.json
++-- ProjectSettings/
+|   +-- AudioManager.asset
+|   +-- ClusterInputManager.asset
+|   +-- DynamicsManager.asset
+|   +-- EditorBuildSettings.asset
+|   +-- EditorSettings.asset
+|   +-- GraphicsSettings.asset
+|   +-- InputManager.asset
+|   +-- MemorySettings.asset
+|   +-- MultiplayerManager.asset
+|   +-- NavMeshAreas.asset
+|   +-- PackageManagerSettings.asset
+|   +-- Packages/
+|   |   +-- com.unity.testtools.codecoverage/
+|   |   |   +-- Settings.json
+|   +-- Physics2DSettings.asset
+|   +-- PresetManager.asset
+|   +-- ProjectSettings.asset
+|   +-- ProjectVersion.txt
+|   +-- QualitySettings.asset
+|   +-- SceneTemplateSettings.json
+|   +-- TagManager.asset
+|   +-- TimeManager.asset
+|   +-- UnityConnectSettings.asset
+|   +-- VersionControlSettings.asset
+|   +-- VFXManager.asset
+|   +-- XRSettings.asset
++-- README.md
++-- UserSettings/
+|   +-- EditorUserSettings.asset
+|   +-- Layouts/
+|   |   +-- default-6000.dwlt
+|   +-- Search.index
+|   +-- Search.settings
